@@ -1,0 +1,10 @@
+{{#each news}}
+<article>
+    <h2>{{this.title}}</h2>
+    {{#if this.imageLink }}
+            <img src="{{this.imageLink}}" alt="">
+    {{/if}}
+    <p><a href={{this.link}}>Читать дальше...</a></p>
+    <p> {{ this.pubDate }} </p>
+</article>
+{{/each}}

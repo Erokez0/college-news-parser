@@ -1,0 +1,36 @@
+{
+  "name": "news-parser",
+  "version": "0.1.0",
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "n"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev:cli": "MODE=cli tsx watch .",
+    "dev:server": "MODE=server tsx watch .",
+    "start:cli": "MODE=cli tsx .",
+    "start:server": "MODE=server tsx .",
+    "test": "vitest",
+    "lint": "oxlint --fix ./src"
+  },
+  "dependencies": {
+    "@types/node": "^24.5.1",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "express-handlebars": "^8.0.3",
+    "fast-xml-parser": "^5.2.5",
+    "tsx": "^4.20.5"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "oxlint": "^1.16.0",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  }
+}
